@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CryptoWatch</string>
+    <string name="crypto_label">Криптовалюта</string>
+    <string name="fiat_label">Фиатная валюта</string>
+    <string name="refresh">Обновить</string>
+    <string name="pair_format">%1$s &lt;&gt; %2$s</string>
+    <string name="price_format">%1$s %2$s</string>
+    <string name="price_placeholder">—</string>
+</resources>
